@@ -1,5 +1,4 @@
-console.log("hi");
-
-for (var i = 5; i < 5; i++) {
-      console.log("code");
+console.log("hi,this is sameem");
+for (var i = 1; i < 5; i++) {
+      console.log("sameem");
 }
